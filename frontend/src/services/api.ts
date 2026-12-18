@@ -6,7 +6,7 @@ export const API_BASE_URL =
 export const API_ORIGIN = API_BASE_URL.replace(/\/api\/v1\/?$/, '');
 
 export const GITHUB_REPO_URL =
-  import.meta.env.VITE_GITHUB_REPO_URL || 'https://github.com/charmi-seera/stockup-ai';
+  import.meta.env.VITE_GITHUB_REPO_URL || 'https://github.com/hameedshaik2345/StockUp';
 
 export const api = axios.create({
   baseURL: API_BASE_URL,
