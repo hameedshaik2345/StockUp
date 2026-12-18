@@ -1,0 +1,286 @@
+product_id,store_id,product_name,category,purchase_price,selling_price,available_units,supplier,distributor_id,expiry_date,last_updated,average_daily_sales,initial_stock,total_purchased,total_sold
+PRD-0001,STR-001,Sona Masoori Rice 5kg,Rice,275.0,315.0,113,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-09-21,2026-12-17,7.79,93,2755,2735
+PRD-0002,STR-001,Sona Masoori Rice 10kg,Rice,596.7,658.8,3,Nandi Oils & Grains Wholesale,DIST-002,2027-07-20,2026-12-17,3.71,46,1321,1364
+PRD-0003,STR-001,India Gate Classic Basmati 1kg,Rice,142.0,168.0,23,Metro Kirana Logistics,DIST-009,2027-08-03,2026-12-17,4.21,66,1688,1731
+PRD-0004,STR-001,Daawat Rozana Basmati 5kg,Rice,390.0,445.0,37,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-07-14,2026-12-17,2.79,38,1056,1057
+PRD-0005,STR-001,Kolam Steam Rice 5kg,Rice,265.0,305.0,28,Nandi Oils & Grains Wholesale,DIST-002,2027-08-15,2026-12-17,5.29,57,1582,1611
+PRD-0006,STR-001,Brown Basmati Rice 1kg,Rice,118.0,140.0,71,Metro Kirana Logistics,DIST-009,2027-04-05,2026-12-17,1.57,27,768,724
+PRD-0007,STR-001,Idli Rice Ponni 5kg,Rice,240.0,280.0,55,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-08-12,2026-12-17,3.29,51,1351,1347
+PRD-0008,STR-001,Matta Boiled Rice 5kg,Rice,255.0,295.0,65,Nandi Oils & Grains Wholesale,DIST-002,2027-11-06,2026-12-17,3.36,32,980,947
+PRD-0009,STR-001,Jeera Samba Rice 1kg,Rice,110.0,130.0,42,Metro Kirana Logistics,DIST-009,2027-08-01,2026-12-17,2.64,28,803,789
+PRD-0010,STR-001,Broken Rice Mogra 5kg,Rice,185.0,215.0,163,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-04-21,2026-12-17,3.0,39,1254,1130
+PRD-0011,STR-001,Organic Sona Masoori 2kg,Rice,148.0,175.0,27,Nandi Oils & Grains Wholesale,DIST-002,2027-06-18,2026-12-17,1.79,24,672,669
+PRD-0012,STR-001,Fortune Sunlite Refined Oil 1L,Cooking oil,149.82,162.0,18,Malnad Spice & Pulses Co.,DIST-010,2027-06-04,2026-12-17,10.5,128,4041,4151
+PRD-0013,STR-001,Gold Winner Sunflower Oil 1L,Cooking oil,148.24,166.32,35,Nandi Oils & Grains Wholesale,DIST-002,2027-05-27,2026-12-17,8.14,108,3374,3447
+PRD-0014,STR-001,Freedom Sunflower Oil 5L Jar,Cooking oil,660.0,735.0,44,Kaveri Wholesale Traders,DIST-003,2027-03-16,2026-12-17,2.21,33,922,911
+PRD-0015,STR-001,Saffola Gold Blended Oil 1L,Cooking oil,172.0,198.0,121,Malnad Spice & Pulses Co.,DIST-010,2027-04-13,2026-12-17,6.0,61,2030,1970
+PRD-0016,STR-001,Dhara Mustard Oil 1L,Cooking oil,158.0,182.0,210,Nandi Oils & Grains Wholesale,DIST-002,2027-06-16,2026-12-17,4.93,50,1727,1567
+PRD-0017,STR-001,Idhayam Gingelly Oil 500ml,Cooking oil,165.0,190.0,60,Kaveri Wholesale Traders,DIST-003,2027-04-29,2026-12-17,2.5,36,1038,1014
+PRD-0018,STR-001,Parachute Virgin Coconut Oil 500ml,Cooking oil,175.0,205.0,65,Malnad Spice & Pulses Co.,DIST-010,2027-06-09,2026-12-17,3.21,40,1211,1186
+PRD-0019,STR-001,Fortune Rice Bran Oil 1L,Cooking oil,145.0,168.0,81,Nandi Oils & Grains Wholesale,DIST-002,2027-07-17,2026-12-17,4.0,45,1377,1341
+PRD-0020,STR-001,Gemini Groundnut Oil 1L,Cooking oil,178.0,205.0,40,Kaveri Wholesale Traders,DIST-003,2027-05-09,2026-12-17,2.86,44,1165,1169
+PRD-0021,STR-001,Ruchi Gold Palmolein Oil 1L,Cooking oil,104.0,120.0,82,Malnad Spice & Pulses Co.,DIST-010,2027-05-16,2026-12-17,6.43,81,2357,2356
+PRD-0022,STR-001,Parry's Pure White Sugar 1kg,Sugar,44.0,52.0,26,Kaveri Wholesale Traders,DIST-003,2027-09-20,2026-12-17,10.36,147,4107,4228
+PRD-0023,STR-001,Madhur Sulphur-Free Sugar 1kg,Sugar,48.0,56.0,30,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-09-29,2026-12-17,6.71,106,2926,3002
+PRD-0024,STR-001,Madhur Pure Sugar 5kg,Sugar,232.0,265.0,40,Kaveri Wholesale Traders,DIST-003,2027-08-24,2026-12-17,2.71,36,995,991
+PRD-0025,STR-001,Organic Brown Sugar 500g,Sugar,52.0,65.0,40,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-09-30,2026-12-17,2.36,28,859,847
+PRD-0026,STR-001,24 Mantra Jaggery Powder 500g,Sugar,58.0,72.0,108,Kaveri Wholesale Traders,DIST-003,2027-06-05,2026-12-17,2.79,42,1290,1224
+PRD-0027,STR-001,Desi Kolhapur Jaggery Block 1kg,Sugar,72.0,88.0,38,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-03-27,2026-12-17,2.14,48,1305,1315
+PRD-0028,STR-001,Trust Classic Sugar Sachets 500g,Sugar,49.0,60.0,12,Kaveri Wholesale Traders,DIST-003,2027-10-27,2026-12-17,0.79,26,704,718
+PRD-0029,STR-001,Mishri Rock Sugar 250g,Sugar,32.0,42.0,32,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-05-14,2026-12-17,1.29,22,668,658
+PRD-0030,STR-001,Bura Desi Khandsari Sugar 1kg,Sugar,64.0,78.0,53,Kaveri Wholesale Traders,DIST-003,2027-06-08,2026-12-17,2.36,27,907,881
+PRD-0031,STR-001,Uttam Cane Sugar 2kg,Sugar,88.0,102.0,72,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-11-08,2026-12-17,3.71,52,1482,1462
+PRD-0032,STR-001,Tata Sampann Toor Dal 1kg,Pulses,177.06,196.56,16,Kaveri Wholesale Traders,DIST-003,2027-04-04,2026-12-17,6.64,96,2680,2760
+PRD-0033,STR-001,Unpolished Moong Dal 1kg,Pulses,143.88,167.4,26,Malnad Spice & Pulses Co.,DIST-010,2027-04-08,2026-12-17,6.29,74,2235,2283
+PRD-0034,STR-001,Urad Gota Whole 1kg,Pulses,148.0,174.0,98,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-07-16,2026-12-17,3.86,63,1848,1813
+PRD-0035,STR-001,Chana Dal Premium 1kg,Pulses,94.0,112.0,19,Kaveri Wholesale Traders,DIST-003,2027-07-06,2026-12-17,4.64,69,1944,1994
+PRD-0036,STR-001,Masoor Dal Red 1kg,Pulses,108.0,128.0,81,Malnad Spice & Pulses Co.,DIST-010,2027-04-30,2026-12-17,3.64,56,1780,1755
+PRD-0037,STR-001,Kabuli Chana Bold 500g,Pulses,78.0,94.0,138,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-09-07,2026-12-17,2.43,44,1274,1180
+PRD-0038,STR-001,Rajma Chitra 500g,Pulses,82.0,98.0,46,Kaveri Wholesale Traders,DIST-003,2027-04-01,2026-12-17,2.5,38,1086,1078
+PRD-0039,STR-001,Green Moong Whole 1kg,Pulses,126.0,148.0,65,Malnad Spice & Pulses Co.,DIST-010,2027-04-04,2026-12-17,3.57,42,1250,1227
+PRD-0040,STR-001,Kala Chana Desi 1kg,Pulses,88.0,105.0,103,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-05-08,2026-12-17,5.79,51,1601,1549
+PRD-0041,STR-001,Roasted Bengal Gram Dalia 500g,Pulses,62.0,76.0,47,Kaveri Wholesale Traders,DIST-003,2027-06-04,2026-12-17,3.57,46,1480,1479
+PRD-0042,STR-001,Lobia White Eyed Beans 500g,Pulses,74.0,90.0,57,Malnad Spice & Pulses Co.,DIST-010,2027-07-06,2026-12-17,2.57,26,758,727
+PRD-0043,STR-001,Parle-G Gold Biscuits 250g,Biscuits,21.0,25.0,26,Bengaluru FMCG Supply Co.,DIST-004,2027-04-06,2026-12-17,22.07,186,5945,6105
+PRD-0044,STR-001,Britannia Good Day Butter 200g,Biscuits,33.0,40.0,75,Sahyadri Foods Wholesale,DIST-006,2027-03-08,2026-12-17,11.79,134,3701,3760
+PRD-0045,STR-001,Britannia Marie Gold 250g,Biscuits,29.0,35.0,167,Bengaluru FMCG Supply Co.,DIST-004,2026-12-24,2026-12-17,11.79,114,3476,3423
+PRD-0046,STR-001,Sunfeast Dark Fantasy Choco 150g,Biscuits,48.0,60.0,143,Sahyadri Foods Wholesale,DIST-006,2027-02-15,2026-12-17,5.64,72,2072,2001
+PRD-0047,STR-001,Cadbury Oreo Vanilla Creme 120g,Biscuits,28.0,35.0,421,Bengaluru FMCG Supply Co.,DIST-004,2027-03-17,2026-12-17,7.43,93,2946,2618
+PRD-0048,STR-001,Parle Monaco Classic 200g,Biscuits,24.0,30.0,146,Sahyadri Foods Wholesale,DIST-006,2027-03-04,2026-12-17,7.57,82,2545,2481
+PRD-0049,STR-001,Britannia NutriChoice Digestive 250g,Biscuits,42.0,50.0,57,Bengaluru FMCG Supply Co.,DIST-004,2027-03-05,2026-12-17,4.93,64,1780,1787
+PRD-0050,STR-001,Unibic Choco Chip Cookies 150g,Biscuits,36.0,45.0,102,Sahyadri Foods Wholesale,DIST-006,2027-04-17,2026-12-17,5.29,48,1547,1493
+PRD-0051,STR-001,Bourbon Chocolate Cream 150g,Biscuits,29.0,35.0,102,Bengaluru FMCG Supply Co.,DIST-004,2027-03-07,2026-12-17,8.43,88,2534,2520
+PRD-0052,STR-001,Krackjack Sweet & Salty 200g,Biscuits,24.0,30.0,114,Sahyadri Foods Wholesale,DIST-006,2027-03-19,2026-12-17,6.0,70,2067,2023
+PRD-0053,STR-001,Hide & Seek Fab Choco 112g,Biscuits,25.0,30.0,118,Bengaluru FMCG Supply Co.,DIST-004,2027-04-13,2026-12-17,5.64,61,1947,1890
+PRD-0054,STR-001,Nandini GoodLife Toned Milk 1L,Dairy products,54.0,62.0,25,Apex Beverage Distributors,DIST-007,2027-01-18,2026-12-17,22.0,213,6505,6693
+PRD-0055,STR-001,Amul Taaza Toned Milk 1L,Dairy products,62.0,70.0,57,South India Dairy Supply,DIST-005,2027-01-21,2026-12-17,11.36,165,4654,4762
+PRD-0056,STR-001,Amul Pasteurised Butter 100g,Dairy products,49.0,58.0,109,Apex Beverage Distributors,DIST-007,2027-01-04,2026-12-17,8.36,102,3028,3021
+PRD-0057,STR-001,Amul Fresh Paneer Block 200g,Dairy products,78.0,92.0,150,South India Dairy Supply,DIST-005,2026-12-22,2026-12-17,6.0,81,2442,2373
+PRD-0058,STR-001,Nandini Thick Curd Pouch 500g,Dairy products,27.0,32.0,244,Apex Beverage Distributors,DIST-007,2027-01-11,2026-12-17,12.29,159,4828,4743
+PRD-0059,STR-001,Amul Processed Cheese Slices 200g,Dairy products,112.0,132.0,186,South India Dairy Supply,DIST-005,2027-01-28,2026-12-17,3.43,54,1593,1461
+PRD-0060,STR-001,Nandini Pure Cow Ghee 500ml,Dairy products,295.0,335.0,75,Apex Beverage Distributors,DIST-007,2027-02-20,2026-12-17,3.57,44,1324,1293
+PRD-0061,STR-001,Amul Mithai Mate Condensed 200g,Dairy products,56.0,66.0,68,South India Dairy Supply,DIST-005,2027-02-23,2026-12-17,2.71,34,1014,980
+PRD-0062,STR-001,Nestle Milkmaid 380g,Dairy products,122.0,142.0,59,Apex Beverage Distributors,DIST-007,2027-04-16,2026-12-17,2.29,32,987,960
+PRD-0063,STR-001,Amul Kool Cafe Bottle 200ml,Dairy products,21.0,25.0,115,South India Dairy Supply,DIST-005,2027-03-02,2026-12-17,5.36,98,2663,2646
+PRD-0064,STR-001,Lay's India's Magic Masala 50g,Snacks,16.5,20.0,25,Bengaluru FMCG Supply Co.,DIST-004,2027-02-05,2026-12-17,20.57,195,6182,6352
+PRD-0065,STR-001,Kurkure Masala Munch 75g,Snacks,16.5,20.0,63,Sahyadri Foods Wholesale,DIST-006,2026-12-30,2026-12-17,15.21,162,4786,4885
+PRD-0066,STR-001,Haldiram's Aloo Bhujia 200g,Snacks,45.0,55.0,234,Metro Kirana Logistics,DIST-009,2027-04-16,2026-12-17,9.14,94,3089,2949
+PRD-0067,STR-001,Haldiram's Moong Dal Namkeen 200g,Snacks,46.0,56.0,91,Bengaluru FMCG Supply Co.,DIST-004,2027-01-01,2026-12-17,6.43,78,2291,2278
+PRD-0068,STR-001,Bingo! Mad Angles Achaari 66g,Snacks,16.5,20.0,123,Sahyadri Foods Wholesale,DIST-006,2027-03-03,2026-12-17,8.64,106,3016,2999
+PRD-0069,STR-001,Maggi 2-Minute Masala Noodles 280g,Snacks,48.0,56.0,600,Metro Kirana Logistics,DIST-009,2027-03-29,2026-12-17,13.5,141,4710,4251
+PRD-0070,STR-001,Yippee Magic Masala Noodles 240g,Snacks,42.0,50.0,105,Bengaluru FMCG Supply Co.,DIST-004,2027-03-29,2026-12-17,7.57,84,2466,2445
+PRD-0071,STR-001,MTR Khaman Dhokla Mix 180g,Snacks,48.0,58.0,75,Sahyadri Foods Wholesale,DIST-006,2027-05-23,2026-12-17,3.93,40,1218,1183
+PRD-0072,STR-001,Act II Butter Popcorn 90g,Snacks,26.0,32.0,118,Metro Kirana Logistics,DIST-009,2027-03-05,2026-12-17,6.79,74,2187,2143
+PRD-0073,STR-001,Bikaji Bikaneri Bhujia 400g,Snacks,88.0,105.0,106,Bengaluru FMCG Supply Co.,DIST-004,2027-04-18,2026-12-17,4.36,50,1558,1502
+PRD-0074,STR-001,Balaji Simply Salted Wafers 65g,Snacks,18.23,21.6,134,Sahyadri Foods Wholesale,DIST-006,2027-01-29,2026-12-17,10.0,96,3016,2978
+PRD-0075,STR-001,Tata Tea Gold 500g,Beverages,235.0,275.0,12,Malnad Spice & Pulses Co.,DIST-010,2027-03-27,2026-12-17,5.86,69,2082,2139
+PRD-0076,STR-001,Brooke Bond Red Label 500g,Beverages,215.0,250.0,31,Sahyadri Foods Wholesale,DIST-006,2027-06-04,2026-12-17,6.21,78,2393,2440
+PRD-0077,STR-001,Bru Instant Coffee 100g,Beverages,168.0,198.0,86,Apex Beverage Distributors,DIST-007,2027-08-29,2026-12-17,5.36,57,1915,1886
+PRD-0078,STR-001,Nescafe Classic Coffee 90g,Beverages,265.0,310.0,46,Malnad Spice & Pulses Co.,DIST-010,2026-12-29,2026-12-17,3.14,44,1266,1264
+PRD-0079,STR-001,Paper Boat Aamras Drink 250ml,Beverages,24.0,30.0,497,Sahyadri Foods Wholesale,DIST-006,2027-04-16,2026-12-17,8.71,93,3405,3001
+PRD-0080,STR-001,Real Mixed Fruit Juice 1L,Beverages,98.0,118.0,172,Apex Beverage Distributors,DIST-007,2027-02-21,2026-12-17,7.36,61,2095,1984
+PRD-0081,STR-001,Maaza Mango Drink 600ml,Beverages,33.0,40.0,291,Malnad Spice & Pulses Co.,DIST-010,2027-02-17,2026-12-17,12.21,130,4143,3982
+PRD-0082,STR-001,Sprite Lime Lemon 750ml,Beverages,34.0,42.0,142,Sahyadri Foods Wholesale,DIST-006,2027-03-07,2026-12-17,12.71,118,3673,3649
+PRD-0083,STR-001,Bournvita Health Drink 500g,Beverages,198.0,232.0,71,Apex Beverage Distributors,DIST-007,2027-06-13,2026-12-17,3.21,46,1332,1307
+PRD-0084,STR-001,Horlicks Classic Malt 500g,Beverages,205.0,240.0,70,Malnad Spice & Pulses Co.,DIST-010,2027-05-27,2026-12-17,3.5,42,1259,1231
+PRD-0085,STR-001,Lifebuoy Total Soap 125g,Personal care,29.0,36.0,180,Bengaluru FMCG Supply Co.,DIST-004,2027-11-04,2026-12-17,9.14,117,3192,3129
+PRD-0086,STR-001,Dettol Original Soap 125g,Personal care,36.0,44.0,41,Vijayanagar Home Care Agencies,DIST-008,2027-07-07,2026-12-17,6.57,104,2628,2691
+PRD-0087,STR-001,Santoor Sandal & Turmeric 150g,Personal care,34.0,42.0,123,Bengaluru FMCG Supply Co.,DIST-004,2027-10-19,2026-12-17,5.0,93,2403,2373
+PRD-0088,STR-001,Colgate Strong Teeth Paste 200g,Personal care,92.0,110.0,118,Vijayanagar Home Care Agencies,DIST-008,2027-06-23,2026-12-17,6.43,81,2295,2258
+PRD-0089,STR-001,Closeup Red Hot Gel 150g,Personal care,76.0,92.0,184,Bengaluru FMCG Supply Co.,DIST-004,2027-10-02,2026-12-17,4.57,64,1785,1665
+PRD-0090,STR-001,Clinic Plus Strong Shampoo 340ml,Personal care,168.0,198.0,59,Vijayanagar Home Care Agencies,DIST-008,2027-11-05,2026-12-17,3.43,48,1285,1274
+PRD-0091,STR-001,Head & Shoulders Cool Menthol 180ml,Personal care,156.0,185.0,43,Bengaluru FMCG Supply Co.,DIST-004,2027-05-09,2026-12-17,2.14,44,1149,1150
+PRD-0092,STR-001,Parachute Coconut Hair Oil 300ml,Personal care,104.0,124.0,54,Vijayanagar Home Care Agencies,DIST-008,2027-11-04,2026-12-17,4.21,61,1578,1585
+PRD-0093,STR-001,Vaseline Intensive Lotion 200ml,Personal care,142.0,168.0,69,Bengaluru FMCG Supply Co.,DIST-004,2027-05-08,2026-12-17,3.0,36,1056,1023
+PRD-0094,STR-001,Ponds Dreamflower Talc 200g,Personal care,98.0,118.0,32,Vijayanagar Home Care Agencies,DIST-008,2027-07-26,2026-12-17,1.64,33,855,856
+PRD-0095,STR-001,Whisper Ultra Clean Pads 15s,Personal care,132.0,158.0,75,Bengaluru FMCG Supply Co.,DIST-004,2027-07-04,2026-12-17,4.07,52,1416,1393
+PRD-0096,STR-001,Surf Excel Quick Wash 1kg,Household products,118.0,138.0,38,Metro Kirana Logistics,DIST-009,2027-10-02,2026-12-17,7.5,87,2729,2778
+PRD-0097,STR-001,Tide Plus Double Power 1kg,Household products,106.0,125.0,123,Vijayanagar Home Care Agencies,DIST-008,2027-10-11,2026-12-17,5.29,76,2172,2125
+PRD-0098,STR-001,Vim Dishwash Gel Lemon 500ml,Household products,92.0,110.0,72,Metro Kirana Logistics,DIST-009,2027-05-28,2026-12-17,6.5,90,2699,2717
+PRD-0099,STR-001,Lizol Disinfectant Citrus 500ml,Household products,96.0,115.0,183,Vijayanagar Home Care Agencies,DIST-008,2027-11-03,2026-12-17,4.64,70,2236,2123
+PRD-0100,STR-001,Harpic Power Plus Toilet 500ml,Household products,88.0,105.0,134,Metro Kirana Logistics,DIST-009,2027-06-04,2026-12-17,6.43,74,2168,2108
+PRD-0101,STR-001,Colin Glass Cleaner Spray 500ml,Household products,84.0,99.0,146,Vijayanagar Home Care Agencies,DIST-008,2027-06-30,2026-12-17,2.79,39,1228,1121
+PRD-0102,STR-001,Good Knight Gold Flash Refill 45ml,Household products,68.0,82.0,72,Metro Kirana Logistics,DIST-009,2027-08-17,2026-12-17,5.79,66,2059,2053
+PRD-0103,STR-001,Odonil Room Freshener Block 75g,Household products,46.0,58.0,134,Vijayanagar Home Care Agencies,DIST-008,2027-07-30,2026-12-17,3.29,50,1489,1405
+PRD-0104,STR-001,Scotch-Brite Scrub Pad Pack of 3,Household products,38.0,48.0,107,Metro Kirana Logistics,DIST-009,2027-06-22,2026-12-17,4.71,63,1918,1874
+PRD-0105,STR-001,Duracell AA Alkaline Pack of 4,Household products,132.0,160.0,119,Vijayanagar Home Care Agencies,DIST-008,2027-08-07,2026-12-17,2.64,34,1149,1064
+PRD-0106,STR-002,India Gate Classic Basmati 1kg,Rice,144.13,170.52,22,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-10-23,2026-12-17,4.0,58,1685,1721
+PRD-0107,STR-002,Matta Boiled Rice 5kg,Rice,258.82,299.42,19,Metro Kirana Logistics,DIST-009,2027-09-14,2026-12-17,2.36,27,718,726
+PRD-0108,STR-002,Jeera Samba Rice 1kg,Rice,111.65,131.95,29,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-07-14,2026-12-17,2.43,25,768,764
+PRD-0109,STR-002,Organic Sona Masoori 2kg,Rice,150.22,177.62,26,Metro Kirana Logistics,DIST-009,2027-08-02,2026-12-17,1.14,21,607,602
+PRD-0110,STR-002,Fortune Sunlite Refined Oil 1L,Cooking oil,152.07,164.43,173,Nandi Oils & Grains Wholesale,DIST-002,2027-05-12,2026-12-17,9.57,111,3615,3553
+PRD-0111,STR-002,Fortune Rice Bran Oil 1L,Cooking oil,147.17,170.52,111,Kaveri Wholesale Traders,DIST-003,2027-06-24,2026-12-17,3.64,39,1226,1154
+PRD-0112,STR-002,Gemini Groundnut Oil 1L,Cooking oil,180.67,208.07,54,Malnad Spice & Pulses Co.,DIST-010,2027-05-19,2026-12-17,2.86,38,1080,1064
+PRD-0113,STR-002,Ruchi Gold Palmolein Oil 1L,Cooking oil,105.56,121.8,109,Nandi Oils & Grains Wholesale,DIST-002,2027-03-25,2026-12-17,6.0,71,2105,2067
+PRD-0114,STR-002,Madhur Sulphur-Free Sugar 1kg,Sugar,48.72,56.84,195,Kaveri Wholesale Traders,DIST-003,2027-08-14,2026-12-17,8.07,93,2825,2723
+PRD-0115,STR-002,Madhur Pure Sugar 5kg,Sugar,235.48,268.97,56,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-10-06,2026-12-17,2.29,31,1045,1020
+PRD-0116,STR-002,24 Mantra Jaggery Powder 500g,Sugar,58.87,73.08,51,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-06-28,2026-12-17,2.71,37,1153,1139
+PRD-0117,STR-002,Trust Classic Sugar Sachets 500g,Sugar,49.73,60.9,29,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-09-26,2026-12-17,1.86,22,686,679
+PRD-0118,STR-002,Bura Desi Khandsari Sugar 1kg,Sugar,64.96,79.17,39,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-07-25,2026-12-17,1.57,24,687,672
+PRD-0119,STR-002,Urad Gota Whole 1kg,Pulses,150.22,176.61,72,Kaveri Wholesale Traders,DIST-003,2027-07-27,2026-12-17,5.29,55,1737,1720
+PRD-0120,STR-002,Masoor Dal Red 1kg,Pulses,109.62,129.92,54,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-07-16,2026-12-17,4.93,48,1367,1361
+PRD-0121,STR-002,Kabuli Chana Bold 500g,Pulses,79.17,95.41,53,Kaveri Wholesale Traders,DIST-003,2027-06-18,2026-12-17,2.93,38,1102,1087
+PRD-0122,STR-002,Green Moong Whole 1kg,Pulses,127.89,150.22,16,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-04-27,2026-12-17,2.64,37,1026,1047
+PRD-0123,STR-002,Parle-G Gold Biscuits 250g,Biscuits,21.31,25.37,325,Sahyadri Foods Wholesale,DIST-006,2027-02-27,2026-12-17,17.64,162,5505,5342
+PRD-0124,STR-002,Britannia Marie Gold 250g,Biscuits,29.43,35.52,127,Sahyadri Foods Wholesale,DIST-006,2027-04-17,2026-12-17,8.71,99,3101,3073
+PRD-0125,STR-002,Parle Monaco Classic 200g,Biscuits,24.36,30.45,100,Bengaluru FMCG Supply Co.,DIST-004,2027-04-13,2026-12-17,6.93,72,2120,2092
+PRD-0126,STR-002,Unibic Choco Chip Cookies 150g,Biscuits,36.54,45.67,57,Bengaluru FMCG Supply Co.,DIST-004,2027-02-07,2026-12-17,2.57,42,1184,1169
+PRD-0127,STR-002,Amul Taaza Toned Milk 1L,Dairy products,62.93,71.05,277,Apex Beverage Distributors,DIST-007,2027-01-18,2026-12-17,9.86,144,4145,4012
+PRD-0128,STR-002,Amul Fresh Paneer Block 200g,Dairy products,79.17,93.38,131,Apex Beverage Distributors,DIST-007,2027-01-11,2026-12-17,6.43,71,2247,2187
+PRD-0129,STR-002,Nandini Pure Cow Ghee 500ml,Dairy products,299.42,340.02,14,South India Dairy Supply,DIST-005,2027-03-18,2026-12-17,2.43,38,1038,1062
+PRD-0130,STR-002,Amul Mithai Mate Condensed 200g,Dairy products,56.84,66.99,21,Apex Beverage Distributors,DIST-007,2027-03-20,2026-12-17,1.36,30,786,795
+PRD-0131,STR-002,Lay's India's Magic Masala 50g,Snacks,16.75,20.3,89,Sahyadri Foods Wholesale,DIST-006,2027-03-21,2026-12-17,17.5,170,5476,5557
+PRD-0132,STR-002,Bingo! Mad Angles Achaari 66g,Snacks,16.75,20.3,228,Metro Kirana Logistics,DIST-009,2027-03-11,2026-12-17,7.5,93,2727,2592
+PRD-0133,STR-002,Maggi 2-Minute Masala Noodles 280g,Snacks,48.72,56.84,118,Bengaluru FMCG Supply Co.,DIST-004,2027-03-18,2026-12-17,11.07,123,3467,3472
+PRD-0134,STR-002,MTR Khaman Dhokla Mix 180g,Snacks,48.72,58.87,99,Metro Kirana Logistics,DIST-009,2027-05-04,2026-12-17,3.14,35,1194,1130
+PRD-0135,STR-002,Bikaji Bikaneri Bhujia 400g,Snacks,89.32,106.57,60,Sahyadri Foods Wholesale,DIST-006,2027-04-18,2026-12-17,2.86,43,1232,1215
+PRD-0136,STR-002,Balaji Simply Salted Wafers 65g,Snacks,18.51,21.92,88,Metro Kirana Logistics,DIST-009,2027-03-18,2026-12-17,7.29,84,2526,2522
+PRD-0137,STR-002,Tata Tea Gold 500g,Beverages,238.52,279.12,153,Sahyadri Foods Wholesale,DIST-006,2027-04-01,2026-12-17,4.86,60,1902,1809
+PRD-0138,STR-002,Bru Instant Coffee 100g,Beverages,170.52,200.97,56,Malnad Spice & Pulses Co.,DIST-010,2027-05-21,2026-12-17,4.64,50,1574,1568
+PRD-0139,STR-002,Nescafe Classic Coffee 90g,Beverages,268.97,314.65,81,Sahyadri Foods Wholesale,DIST-006,2027-08-02,2026-12-17,3.86,38,1153,1110
+PRD-0140,STR-002,Paper Boat Aamras Drink 250ml,Beverages,24.36,30.45,59,Apex Beverage Distributors,DIST-007,2027-02-17,2026-12-17,7.57,81,2276,2298
+PRD-0141,STR-002,Bournvita Health Drink 500g,Beverages,200.97,235.48,56,Malnad Spice & Pulses Co.,DIST-010,2027-04-28,2026-12-17,3.21,41,1216,1201
+PRD-0142,STR-002,Lifebuoy Total Soap 125g,Personal care,29.43,36.54,111,Vijayanagar Home Care Agencies,DIST-008,2027-08-17,2026-12-17,7.36,102,2791,2782
+PRD-0143,STR-002,Dettol Original Soap 125g,Personal care,36.54,44.66,154,Bengaluru FMCG Supply Co.,DIST-004,2027-04-29,2026-12-17,6.21,90,2549,2485
+PRD-0144,STR-002,Santoor Sandal & Turmeric 150g,Personal care,34.51,42.63,78,Vijayanagar Home Care Agencies,DIST-008,2027-08-16,2026-12-17,6.43,81,2334,2337
+PRD-0145,STR-002,Colgate Strong Teeth Paste 200g,Personal care,93.38,111.65,111,Bengaluru FMCG Supply Co.,DIST-004,2027-08-04,2026-12-17,4.79,71,1874,1834
+PRD-0146,STR-002,Head & Shoulders Cool Menthol 180ml,Personal care,158.34,187.77,26,Vijayanagar Home Care Agencies,DIST-008,2027-09-24,2026-12-17,2.93,38,998,1010
+PRD-0147,STR-002,Surf Excel Quick Wash 1kg,Household products,119.77,140.07,117,Vijayanagar Home Care Agencies,DIST-008,2027-07-03,2026-12-17,7.86,76,2482,2441
+PRD-0148,STR-002,Good Knight Gold Flash Refill 45ml,Household products,69.02,83.23,86,Vijayanagar Home Care Agencies,DIST-008,2027-08-19,2026-12-17,4.79,58,1666,1638
+PRD-0149,STR-002,Odonil Room Freshener Block 75g,Household products,46.69,58.87,113,Metro Kirana Logistics,DIST-009,2027-08-28,2026-12-17,3.57,43,1427,1357
+PRD-0150,STR-002,Scotch-Brite Scrub Pad Pack of 3,Household products,38.57,48.72,117,Vijayanagar Home Care Agencies,DIST-008,2027-07-14,2026-12-17,4.14,55,1787,1725
+PRD-0151,STR-003,India Gate Classic Basmati 1kg,Rice,146.26,173.04,144,Nandi Oils & Grains Wholesale,DIST-002,2027-06-20,2026-12-17,5.36,70,1854,1780
+PRD-0152,STR-003,Kolam Steam Rice 5kg,Rice,272.95,314.15,100,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-08-12,2026-12-17,4.5,60,1769,1729
+PRD-0153,STR-003,Idli Rice Ponni 5kg,Rice,247.2,288.4,25,Metro Kirana Logistics,DIST-009,2027-09-11,2026-12-17,3.5,54,1546,1575
+PRD-0154,STR-003,Matta Boiled Rice 5kg,Rice,262.65,303.85,53,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-04-28,2026-12-17,2.21,33,939,919
+PRD-0155,STR-003,Jeera Samba Rice 1kg,Rice,113.3,133.9,80,Nandi Oils & Grains Wholesale,DIST-002,2027-08-17,2026-12-17,3.14,30,946,896
+PRD-0156,STR-003,Broken Rice Mogra 5kg,Rice,190.55,221.45,34,Metro Kirana Logistics,DIST-009,2027-05-19,2026-12-17,4.21,41,1218,1225
+PRD-0157,STR-003,Freedom Sunflower Oil 5L Jar,Cooking oil,679.8,757.05,41,Nandi Oils & Grains Wholesale,DIST-002,2027-05-28,2026-12-17,3.29,35,1118,1112
+PRD-0158,STR-003,Saffola Gold Blended Oil 1L,Cooking oil,177.16,203.94,115,Kaveri Wholesale Traders,DIST-003,2027-05-05,2026-12-17,4.57,65,1960,1910
+PRD-0159,STR-003,Parachute Virgin Coconut Oil 500ml,Cooking oil,180.25,211.15,23,Kaveri Wholesale Traders,DIST-003,2027-06-28,2026-12-17,2.64,43,1205,1225
+PRD-0160,STR-003,Parry's Pure White Sugar 1kg,Sugar,45.32,53.56,352,Kaveri Wholesale Traders,DIST-003,2027-06-30,2026-12-17,11.43,155,4529,4332
+PRD-0161,STR-003,Madhur Pure Sugar 5kg,Sugar,238.96,272.95,60,Kaveri Wholesale Traders,DIST-003,2027-07-13,2026-12-17,2.29,38,1220,1198
+PRD-0162,STR-003,Uttam Cane Sugar 2kg,Sugar,90.64,105.06,119,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-06-04,2026-12-17,5.29,55,1753,1689
+PRD-0163,STR-003,Urad Gota Whole 1kg,Pulses,152.44,179.22,115,Malnad Spice & Pulses Co.,DIST-010,2027-05-05,2026-12-17,4.5,66,2116,2067
+PRD-0164,STR-003,Kabuli Chana Bold 500g,Pulses,80.34,96.82,72,Malnad Spice & Pulses Co.,DIST-010,2027-06-07,2026-12-17,2.57,46,1284,1258
+PRD-0165,STR-003,Green Moong Whole 1kg,Pulses,129.78,152.44,59,Kaveri Wholesale Traders,DIST-003,2027-06-18,2026-12-17,3.93,44,1350,1335
+PRD-0166,STR-003,Parle-G Gold Biscuits 250g,Biscuits,21.63,25.75,375,Bengaluru FMCG Supply Co.,DIST-004,2027-03-06,2026-12-17,20.93,196,6586,6407
+PRD-0167,STR-003,Sunfeast Dark Fantasy Choco 150g,Biscuits,49.44,61.8,132,Sahyadri Foods Wholesale,DIST-006,2027-02-12,2026-12-17,7.71,76,2488,2432
+PRD-0168,STR-003,Parle Monaco Classic 200g,Biscuits,24.72,30.9,180,Sahyadri Foods Wholesale,DIST-006,2027-02-06,2026-12-17,8.5,87,2570,2477
+PRD-0169,STR-003,Britannia NutriChoice Digestive 250g,Biscuits,43.26,51.5,66,Bengaluru FMCG Supply Co.,DIST-004,2027-04-20,2026-12-17,7.07,68,2145,2147
+PRD-0170,STR-003,Unibic Choco Chip Cookies 150g,Biscuits,37.08,46.35,60,Sahyadri Foods Wholesale,DIST-006,2027-02-12,2026-12-17,4.14,51,1509,1500
+PRD-0171,STR-003,Krackjack Sweet & Salty 200g,Biscuits,24.72,30.9,97,Sahyadri Foods Wholesale,DIST-006,2027-04-12,2026-12-17,5.93,74,2135,2112
+PRD-0172,STR-003,Nandini GoodLife Toned Milk 1L,Dairy products,55.62,63.86,556,Apex Beverage Distributors,DIST-007,2027-02-08,2026-12-17,20.07,224,7288,6956
+PRD-0173,STR-003,Amul Pasteurised Butter 100g,Dairy products,50.47,59.74,123,Apex Beverage Distributors,DIST-007,2027-02-28,2026-12-17,7.64,107,3309,3293
+PRD-0174,STR-003,Amul Fresh Paneer Block 200g,Dairy products,80.34,94.76,45,South India Dairy Supply,DIST-005,2027-01-11,2026-12-17,5.57,85,2403,2443
+PRD-0175,STR-003,Amul Mithai Mate Condensed 200g,Dairy products,57.68,67.98,72,South India Dairy Supply,DIST-005,2027-05-25,2026-12-17,3.21,36,1167,1131
+PRD-0176,STR-003,Amul Kool Cafe Bottle 200ml,Dairy products,21.63,25.75,229,South India Dairy Supply,DIST-005,2027-01-20,2026-12-17,9.0,103,3201,3075
+PRD-0177,STR-003,Lay's India's Magic Masala 50g,Snacks,17.0,20.6,630,Metro Kirana Logistics,DIST-009,2027-03-01,2026-12-17,22.5,205,7139,6714
+PRD-0178,STR-003,Haldiram's Moong Dal Namkeen 200g,Snacks,47.38,57.68,85,Metro Kirana Logistics,DIST-009,2027-02-16,2026-12-17,6.36,82,2295,2292
+PRD-0179,STR-003,Bingo! Mad Angles Achaari 66g,Snacks,17.0,20.6,133,Bengaluru FMCG Supply Co.,DIST-004,2027-03-26,2026-12-17,9.36,112,3176,3155
+PRD-0180,STR-003,Yippee Magic Masala Noodles 240g,Snacks,43.26,51.5,215,Metro Kirana Logistics,DIST-009,2027-03-04,2026-12-17,9.71,88,2802,2675
+PRD-0181,STR-003,MTR Khaman Dhokla Mix 180g,Snacks,49.44,59.74,33,Bengaluru FMCG Supply Co.,DIST-004,2027-04-30,2026-12-17,3.43,43,1178,1188
+PRD-0182,STR-003,Act II Butter Popcorn 90g,Snacks,26.78,32.96,113,Sahyadri Foods Wholesale,DIST-006,2027-02-08,2026-12-17,6.79,77,2484,2448
+PRD-0183,STR-003,Tata Tea Gold 500g,Beverages,242.05,283.25,160,Apex Beverage Distributors,DIST-007,2027-07-27,2026-12-17,7.36,73,2350,2263
+PRD-0184,STR-003,Bournvita Health Drink 500g,Beverages,203.94,238.96,94,Sahyadri Foods Wholesale,DIST-006,2027-04-08,2026-12-17,3.79,49,1634,1589
+PRD-0185,STR-003,Santoor Sandal & Turmeric 150g,Personal care,35.02,43.26,146,Bengaluru FMCG Supply Co.,DIST-004,2027-08-31,2026-12-17,6.36,98,2667,2619
+PRD-0186,STR-003,Closeup Red Hot Gel 150g,Personal care,78.28,94.76,110,Bengaluru FMCG Supply Co.,DIST-004,2027-10-27,2026-12-17,5.07,68,1836,1794
+PRD-0187,STR-003,Clinic Plus Strong Shampoo 340ml,Personal care,173.04,203.94,102,Vijayanagar Home Care Agencies,DIST-008,2027-09-09,2026-12-17,3.57,51,1369,1318
+PRD-0188,STR-003,Head & Shoulders Cool Menthol 180ml,Personal care,160.68,190.55,25,Bengaluru FMCG Supply Co.,DIST-004,2027-05-23,2026-12-17,3.21,46,1301,1322
+PRD-0189,STR-003,Ponds Dreamflower Talc 200g,Personal care,100.94,121.54,67,Vijayanagar Home Care Agencies,DIST-008,2027-08-22,2026-12-17,3.0,35,1019,987
+PRD-0190,STR-003,Vim Dishwash Gel Lemon 500ml,Household products,94.76,113.3,125,Metro Kirana Logistics,DIST-009,2027-11-04,2026-12-17,6.64,95,2689,2659
+PRD-0191,STR-003,Lizol Disinfectant Citrus 500ml,Household products,98.88,118.45,115,Vijayanagar Home Care Agencies,DIST-008,2027-09-01,2026-12-17,5.29,74,2218,2177
+PRD-0192,STR-003,Harpic Power Plus Toilet 500ml,Household products,90.64,108.15,162,Metro Kirana Logistics,DIST-009,2027-09-25,2026-12-17,5.79,77,2446,2361
+PRD-0193,STR-003,Colin Glass Cleaner Spray 500ml,Household products,86.52,101.97,57,Vijayanagar Home Care Agencies,DIST-008,2027-09-23,2026-12-17,3.64,41,1252,1236
+PRD-0194,STR-003,Good Knight Gold Flash Refill 45ml,Household products,70.04,84.46,85,Metro Kirana Logistics,DIST-009,2027-10-21,2026-12-17,4.57,70,1949,1934
+PRD-0195,STR-003,Duracell AA Alkaline Pack of 4,Household products,135.96,164.8,48,Vijayanagar Home Care Agencies,DIST-008,2027-08-27,2026-12-17,2.07,36,1035,1023
+PRD-0196,STR-004,Sona Masoori Rice 5kg,Rice,287.38,329.17,188,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-10-17,2026-12-17,8.43,94,2717,2623
+PRD-0197,STR-004,India Gate Classic Basmati 1kg,Rice,148.39,175.56,45,Metro Kirana Logistics,DIST-009,2027-06-10,2026-12-17,4.57,66,1960,1981
+PRD-0198,STR-004,Daawat Rozana Basmati 5kg,Rice,407.55,465.02,36,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-08-02,2026-12-17,2.5,38,1096,1098
+PRD-0199,STR-004,Brown Basmati Rice 1kg,Rice,123.31,146.3,18,Metro Kirana Logistics,DIST-009,2027-04-04,2026-12-17,2.29,27,804,813
+PRD-0200,STR-004,Idli Rice Ponni 5kg,Rice,250.8,292.6,122,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-10-26,2026-12-17,4.29,51,1593,1522
+PRD-0201,STR-004,Matta Boiled Rice 5kg,Rice,266.47,308.27,89,Nandi Oils & Grains Wholesale,DIST-002,2027-05-12,2026-12-17,3.0,32,955,898
+PRD-0202,STR-004,Broken Rice Mogra 5kg,Rice,193.32,224.67,30,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-05-27,2026-12-17,4.0,39,1190,1199
+PRD-0203,STR-004,Fortune Sunlite Refined Oil 1L,Cooking oil,156.56,169.29,178,Malnad Spice & Pulses Co.,DIST-010,2027-05-26,2026-12-17,13.36,128,4201,4151
+PRD-0204,STR-004,Parachute Virgin Coconut Oil 500ml,Cooking oil,182.88,214.22,71,Malnad Spice & Pulses Co.,DIST-010,2027-05-20,2026-12-17,3.36,41,1155,1125
+PRD-0205,STR-004,Fortune Rice Bran Oil 1L,Cooking oil,151.52,175.56,57,Nandi Oils & Grains Wholesale,DIST-002,2027-07-16,2026-12-17,2.64,45,1237,1225
+PRD-0206,STR-004,Ruchi Gold Palmolein Oil 1L,Cooking oil,108.68,125.4,136,Malnad Spice & Pulses Co.,DIST-010,2027-03-01,2026-12-17,6.79,82,2361,2307
+PRD-0207,STR-004,Parry's Pure White Sugar 1kg,Sugar,45.98,54.34,117,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-05-04,2026-12-17,10.57,148,4466,4497
+PRD-0208,STR-004,Madhur Sulphur-Free Sugar 1kg,Sugar,50.16,58.52,111,Kaveri Wholesale Traders,DIST-003,2027-09-26,2026-12-17,8.86,107,3239,3235
+PRD-0209,STR-004,Desi Kolhapur Jaggery Block 1kg,Sugar,75.24,91.96,76,Kaveri Wholesale Traders,DIST-003,2027-06-11,2026-12-17,4.07,48,1484,1456
+PRD-0210,STR-004,Trust Classic Sugar Sachets 500g,Sugar,51.2,62.7,49,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-09-04,2026-12-17,2.5,26,834,811
+PRD-0211,STR-004,Uttam Cane Sugar 2kg,Sugar,91.96,106.59,117,Kaveri Wholesale Traders,DIST-003,2027-09-15,2026-12-17,5.14,53,1676,1612
+PRD-0212,STR-004,Urad Gota Whole 1kg,Pulses,154.66,181.83,138,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-07-04,2026-12-17,4.86,63,2026,1951
+PRD-0213,STR-004,Kabuli Chana Bold 500g,Pulses,81.51,98.23,29,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-07-22,2026-12-17,3.07,44,1247,1262
+PRD-0214,STR-004,Rajma Chitra 500g,Pulses,85.69,102.41,55,Kaveri Wholesale Traders,DIST-003,2027-08-22,2026-12-17,2.57,38,1084,1067
+PRD-0215,STR-004,Britannia Marie Gold 250g,Biscuits,30.3,36.57,136,Sahyadri Foods Wholesale,DIST-006,2027-04-20,2026-12-17,9.14,115,3185,3164
+PRD-0216,STR-004,Cadbury Oreo Vanilla Creme 120g,Biscuits,29.26,36.57,276,Sahyadri Foods Wholesale,DIST-006,2027-02-18,2026-12-17,9.29,94,2965,2783
+PRD-0217,STR-004,Bourbon Chocolate Cream 150g,Biscuits,30.3,36.57,96,Sahyadri Foods Wholesale,DIST-006,2027-02-12,2026-12-17,7.0,89,2572,2565
+PRD-0218,STR-004,Krackjack Sweet & Salty 200g,Biscuits,25.08,31.35,168,Bengaluru FMCG Supply Co.,DIST-004,2027-02-13,2026-12-17,5.57,71,2086,1989
+PRD-0219,STR-004,Hide & Seek Fab Choco 112g,Biscuits,26.12,31.35,133,Sahyadri Foods Wholesale,DIST-006,2027-03-16,2026-12-17,4.29,62,1940,1869
+PRD-0220,STR-004,Amul Pasteurised Butter 100g,Dairy products,51.2,60.61,183,South India Dairy Supply,DIST-005,2027-01-19,2026-12-17,9.57,103,3189,3109
+PRD-0221,STR-004,Nandini Pure Cow Ghee 500ml,Dairy products,308.27,350.07,83,South India Dairy Supply,DIST-005,2027-03-28,2026-12-17,3.79,44,1386,1347
+PRD-0222,STR-004,Amul Mithai Mate Condensed 200g,Dairy products,58.52,68.97,86,Apex Beverage Distributors,DIST-007,2027-03-22,2026-12-17,3.43,35,1112,1061
+PRD-0223,STR-004,Amul Kool Cafe Bottle 200ml,Dairy products,21.95,26.12,111,Apex Beverage Distributors,DIST-007,2027-01-28,2026-12-17,7.07,98,3098,3085
+PRD-0224,STR-004,Haldiram's Aloo Bhujia 200g,Snacks,47.02,57.47,72,Metro Kirana Logistics,DIST-009,2027-02-08,2026-12-17,7.57,95,2549,2572
+PRD-0225,STR-004,Haldiram's Moong Dal Namkeen 200g,Snacks,48.07,58.52,68,Bengaluru FMCG Supply Co.,DIST-004,2027-03-08,2026-12-17,5.86,79,2338,2349
+PRD-0226,STR-004,Bingo! Mad Angles Achaari 66g,Snacks,17.24,20.9,247,Sahyadri Foods Wholesale,DIST-006,2027-02-02,2026-12-17,9.21,107,3231,3091
+PRD-0227,STR-004,Act II Butter Popcorn 90g,Snacks,27.17,33.44,127,Metro Kirana Logistics,DIST-009,2027-04-17,2026-12-17,5.71,74,2042,1989
+PRD-0228,STR-004,Bikaji Bikaneri Bhujia 400g,Snacks,91.96,109.72,47,Bengaluru FMCG Supply Co.,DIST-004,2027-02-15,2026-12-17,4.5,50,1500,1503
+PRD-0229,STR-004,Tata Tea Gold 500g,Beverages,245.57,287.38,110,Malnad Spice & Pulses Co.,DIST-010,2027-07-04,2026-12-17,6.36,69,2155,2114
+PRD-0230,STR-004,Bournvita Health Drink 500g,Beverages,206.91,242.44,17,Apex Beverage Distributors,DIST-007,2027-03-23,2026-12-17,2.79,47,1344,1374
+PRD-0231,STR-004,Lifebuoy Total Soap 125g,Personal care,30.3,37.62,180,Vijayanagar Home Care Agencies,DIST-008,2027-09-14,2026-12-17,7.14,118,2956,2894
+PRD-0232,STR-004,Santoor Sandal & Turmeric 150g,Personal care,35.53,43.89,93,Vijayanagar Home Care Agencies,DIST-008,2027-06-12,2026-12-17,8.57,94,2717,2718
+PRD-0233,STR-004,Colgate Strong Teeth Paste 200g,Personal care,96.14,114.95,174,Bengaluru FMCG Supply Co.,DIST-004,2027-05-10,2026-12-17,6.07,82,2290,2198
+PRD-0234,STR-004,Head & Shoulders Cool Menthol 180ml,Personal care,163.02,193.32,39,Vijayanagar Home Care Agencies,DIST-008,2027-09-29,2026-12-17,2.29,44,1130,1135
+PRD-0235,STR-004,Whisper Ultra Clean Pads 15s,Personal care,137.94,165.11,119,Vijayanagar Home Care Agencies,DIST-008,2027-06-18,2026-12-17,3.86,53,1535,1469
+PRD-0236,STR-004,Lizol Disinfectant Citrus 500ml,Household products,100.32,120.17,92,Metro Kirana Logistics,DIST-009,2027-09-18,2026-12-17,4.0,71,1916,1895
+PRD-0237,STR-004,Harpic Power Plus Toilet 500ml,Household products,91.96,109.72,46,Vijayanagar Home Care Agencies,DIST-008,2027-10-02,2026-12-17,5.29,74,2042,2070
+PRD-0238,STR-004,Good Knight Gold Flash Refill 45ml,Household products,71.06,85.69,37,Vijayanagar Home Care Agencies,DIST-008,2027-05-31,2026-12-17,5.57,66,2029,2058
+PRD-0239,STR-004,Odonil Room Freshener Block 75g,Household products,48.07,60.61,124,Metro Kirana Logistics,DIST-009,2027-09-19,2026-12-17,4.21,50,1616,1542
+PRD-0240,STR-004,Duracell AA Alkaline Pack of 4,Household products,137.94,167.2,67,Metro Kirana Logistics,DIST-009,2027-05-21,2026-12-17,3.07,35,1065,1033
+PRD-0241,STR-005,Sona Masoori Rice 5kg,Rice,291.5,333.9,178,Nandi Oils & Grains Wholesale,DIST-002,2027-10-25,2026-12-17,7.43,92,2782,2696
+PRD-0242,STR-005,Sona Masoori Rice 10kg,Rice,632.5,698.33,76,Metro Kirana Logistics,DIST-009,2027-11-04,2026-12-17,2.79,46,1334,1304
+PRD-0243,STR-005,Idli Rice Ponni 5kg,Rice,254.4,296.8,131,Nandi Oils & Grains Wholesale,DIST-002,2027-09-25,2026-12-17,4.29,50,1564,1483
+PRD-0244,STR-005,Jeera Samba Rice 1kg,Rice,116.6,137.8,64,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-08-25,2026-12-17,3.14,28,844,808
+PRD-0245,STR-005,Broken Rice Mogra 5kg,Rice,196.1,227.9,40,Nandi Oils & Grains Wholesale,DIST-002,2027-09-02,2026-12-17,3.14,38,1141,1139
+PRD-0246,STR-005,Parachute Virgin Coconut Oil 500ml,Cooking oil,185.5,217.3,84,Nandi Oils & Grains Wholesale,DIST-002,2027-08-11,2026-12-17,2.71,40,1170,1126
+PRD-0247,STR-005,Parry's Pure White Sugar 1kg,Sugar,46.64,55.12,287,Kaveri Wholesale Traders,DIST-003,2027-08-07,2026-12-17,11.86,145,4713,4571
+PRD-0248,STR-005,Madhur Sulphur-Free Sugar 1kg,Sugar,50.88,59.36,190,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-06-07,2026-12-17,9.21,105,3293,3208
+PRD-0249,STR-005,Madhur Pure Sugar 5kg,Sugar,245.92,280.9,15,Kaveri Wholesale Traders,DIST-003,2027-09-13,2026-12-17,2.29,35,1058,1078
+PRD-0250,STR-005,Organic Brown Sugar 500g,Sugar,55.12,68.9,62,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-06-03,2026-12-17,2.57,28,850,816
+PRD-0251,STR-005,Desi Kolhapur Jaggery Block 1kg,Sugar,76.32,93.28,77,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-05-16,2026-12-17,3.86,47,1426,1396
+PRD-0252,STR-005,Mishri Rock Sugar 250g,Sugar,33.92,44.52,37,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-09-14,2026-12-17,1.57,22,696,681
+PRD-0253,STR-005,Bura Desi Khandsari Sugar 1kg,Sugar,67.84,82.68,24,Kaveri Wholesale Traders,DIST-003,2027-04-21,2026-12-17,2.07,27,808,811
+PRD-0254,STR-005,Unpolished Moong Dal 1kg,Pulses,152.51,177.44,135,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-08-05,2026-12-17,5.5,72,2246,2183
+PRD-0255,STR-005,Urad Gota Whole 1kg,Pulses,156.88,184.44,52,Kaveri Wholesale Traders,DIST-003,2027-03-27,2026-12-17,5.0,62,1941,1951
+PRD-0256,STR-005,Rajma Chitra 500g,Pulses,86.92,103.88,54,Malnad Spice & Pulses Co.,DIST-010,2027-06-17,2026-12-17,3.14,37,1182,1165
+PRD-0257,STR-005,Green Moong Whole 1kg,Pulses,133.56,156.88,82,Deccan Agro Distributors Pvt Ltd,DIST-001,2027-04-22,2026-12-17,4.0,41,1421,1380
+PRD-0258,STR-005,Britannia Good Day Butter 200g,Biscuits,34.98,42.4,352,Sahyadri Foods Wholesale,DIST-006,2027-03-15,2026-12-17,12.86,132,4469,4249
+PRD-0259,STR-005,Britannia NutriChoice Digestive 250g,Biscuits,44.52,53.0,157,Bengaluru FMCG Supply Co.,DIST-004,2027-03-27,2026-12-17,6.14,64,2035,1942
+PRD-0260,STR-005,Krackjack Sweet & Salty 200g,Biscuits,25.44,31.8,169,Sahyadri Foods Wholesale,DIST-006,2027-02-06,2026-12-17,6.0,69,2106,2006
+PRD-0261,STR-005,Hide & Seek Fab Choco 112g,Biscuits,26.5,31.8,44,Bengaluru FMCG Supply Co.,DIST-004,2027-04-02,2026-12-17,6.43,61,1873,1890
+PRD-0262,STR-005,Amul Taaza Toned Milk 1L,Dairy products,65.72,74.2,159,South India Dairy Supply,DIST-005,2027-01-17,2026-12-17,13.14,163,4944,4948
+PRD-0263,STR-005,Nandini Thick Curd Pouch 500g,Dairy products,28.62,33.92,140,Apex Beverage Distributors,DIST-007,2027-01-11,2026-12-17,11.93,157,4305,4322
+PRD-0264,STR-005,Amul Processed Cheese Slices 200g,Dairy products,118.72,139.92,59,South India Dairy Supply,DIST-005,2027-04-01,2026-12-17,3.86,53,1578,1572
+PRD-0265,STR-005,Nandini Pure Cow Ghee 500ml,Dairy products,312.7,355.1,59,Apex Beverage Distributors,DIST-007,2027-04-15,2026-12-17,2.64,43,1278,1262
+PRD-0266,STR-005,Bingo! Mad Angles Achaari 66g,Snacks,17.49,21.2,62,Metro Kirana Logistics,DIST-009,2027-02-26,2026-12-17,9.07,105,3174,3217
+PRD-0267,STR-005,Maggi 2-Minute Masala Noodles 280g,Snacks,50.88,59.36,297,Bengaluru FMCG Supply Co.,DIST-004,2027-03-30,2026-12-17,10.93,139,3992,3834
+PRD-0268,STR-005,Brooke Bond Red Label 500g,Beverages,227.9,265.0,99,Apex Beverage Distributors,DIST-007,2027-03-23,2026-12-17,5.29,77,2181,2159
+PRD-0269,STR-005,Paper Boat Aamras Drink 250ml,Beverages,25.44,31.8,112,Apex Beverage Distributors,DIST-007,2027-02-13,2026-12-17,5.93,92,2719,2699
+PRD-0270,STR-005,Real Mixed Fruit Juice 1L,Beverages,103.88,125.08,126,Malnad Spice & Pulses Co.,DIST-010,2027-03-08,2026-12-17,4.36,61,1770,1705
+PRD-0271,STR-005,Maaza Mango Drink 600ml,Beverages,34.98,42.4,130,Sahyadri Foods Wholesale,DIST-006,2027-03-31,2026-12-17,11.29,129,4121,4120
+PRD-0272,STR-005,Horlicks Classic Malt 500g,Beverages,217.3,254.4,79,Sahyadri Foods Wholesale,DIST-006,2027-05-18,2026-12-17,3.21,41,1300,1262
+PRD-0273,STR-005,Lifebuoy Total Soap 125g,Personal care,30.74,38.16,199,Bengaluru FMCG Supply Co.,DIST-004,2027-08-30,2026-12-17,8.36,115,3292,3208
+PRD-0274,STR-005,Santoor Sandal & Turmeric 150g,Personal care,36.04,44.52,228,Bengaluru FMCG Supply Co.,DIST-004,2027-06-15,2026-12-17,8.14,92,2741,2605
+PRD-0275,STR-005,Colgate Strong Teeth Paste 200g,Personal care,97.52,116.6,77,Vijayanagar Home Care Agencies,DIST-008,2027-10-05,2026-12-17,5.71,80,2091,2094
+PRD-0276,STR-005,Closeup Red Hot Gel 150g,Personal care,80.56,97.52,92,Bengaluru FMCG Supply Co.,DIST-004,2027-07-07,2026-12-17,4.86,64,1684,1656
+PRD-0277,STR-005,Clinic Plus Strong Shampoo 340ml,Personal care,178.08,209.88,68,Vijayanagar Home Care Agencies,DIST-008,2027-07-11,2026-12-17,3.71,47,1251,1230
+PRD-0278,STR-005,Head & Shoulders Cool Menthol 180ml,Personal care,165.36,196.1,91,Bengaluru FMCG Supply Co.,DIST-004,2027-09-05,2026-12-17,2.93,43,1166,1118
+PRD-0279,STR-005,Whisper Ultra Clean Pads 15s,Personal care,139.92,167.48,29,Bengaluru FMCG Supply Co.,DIST-004,2027-05-23,2026-12-17,3.14,52,1408,1431
+PRD-0280,STR-005,Surf Excel Quick Wash 1kg,Household products,125.08,146.28,35,Metro Kirana Logistics,DIST-009,2027-05-27,2026-12-17,5.43,86,2614,2665
+PRD-0281,STR-005,Vim Dishwash Gel Lemon 500ml,Household products,97.52,116.6,83,Metro Kirana Logistics,DIST-009,2027-07-06,2026-12-17,5.79,89,2489,2495
+PRD-0282,STR-005,Harpic Power Plus Toilet 500ml,Household products,93.28,111.3,109,Metro Kirana Logistics,DIST-009,2027-04-25,2026-12-17,6.43,72,2112,2075
+PRD-0283,STR-005,Good Knight Gold Flash Refill 45ml,Household products,72.08,86.92,79,Metro Kirana Logistics,DIST-009,2027-06-22,2026-12-17,4.57,65,1751,1737
+PRD-0284,STR-005,Scotch-Brite Scrub Pad Pack of 3,Household products,40.28,50.88,91,Metro Kirana Logistics,DIST-009,2027-06-07,2026-12-17,4.14,62,1833,1804
+PRD-0285,STR-005,Duracell AA Alkaline Pack of 4,Household products,139.92,169.6,92,Vijayanagar Home Care Agencies,DIST-008,2027-11-04,2026-12-17,3.36,34,1157,1099

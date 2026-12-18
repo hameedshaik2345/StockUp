@@ -1,0 +1,25 @@
+{
+  "seed": 42,
+  "start_date": "2025-12-18",
+  "end_date": "2026-12-17",
+  "stores": 5,
+  "distributors": 10,
+  "products_total": 285,
+  "demo_store_products": 105,
+  "daily_sales_rows": 104025,
+  "purchase_invoices": 600,
+  "invoice_line_items": 3420,
+  "inventory_movements": 7410,
+  "categories": [
+    "Beverages",
+    "Biscuits",
+    "Cooking oil",
+    "Dairy products",
+    "Household products",
+    "Personal care",
+    "Pulses",
+    "Rice",
+    "Snacks",
+    "Sugar"
+  ]
+}

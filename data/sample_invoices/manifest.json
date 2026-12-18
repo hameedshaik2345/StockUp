@@ -1,0 +1,62 @@
+[
+  {
+    "filename": "sample_invoice_1_standard.png",
+    "title": "Standard Restock Invoice (PNG)",
+    "description": "Clean distributor invoice for oil, rice, and sugar matching existing store SKUs.",
+    "format": "PNG",
+    "distributor": "Deccan Agro Distributors Pvt Ltd",
+    "invoice_number": "DEMO-INV-2026-901",
+    "expected_total": 11949.0,
+    "synthetic_notice": "SYNTHETIC DEMO DOCUMENT"
+  },
+  {
+    "filename": "sample_invoice_2_price_hike.png",
+    "title": "Supplier Price Hike Invoice (PNG)",
+    "description": "Shows a +14% supplier price increase on Sunflower Oil & Groundnut Oil to test price variance alerts.",
+    "format": "PNG",
+    "distributor": "Nandi Oils & Grains Wholesale",
+    "invoice_number": "DEMO-INV-2026-902",
+    "expected_total": 12526.5,
+    "synthetic_notice": "SYNTHETIC DEMO DOCUMENT"
+  },
+  {
+    "filename": "sample_invoice_3_arithmetic_error.jpg",
+    "title": "Arithmetic Discrepancy Scan (JPG)",
+    "description": "Simulated scanned JPG with an intentional Rs. 450 total overcharge to test arithmetic verification.",
+    "format": "JPG",
+    "distributor": "Bengaluru FMCG Supply Co.",
+    "invoice_number": "DEMO-INV-2026-903",
+    "expected_total": 4377.0,
+    "synthetic_notice": "SYNTHETIC DEMO DOCUMENT"
+  },
+  {
+    "filename": "sample_invoice_4_missing_tax.jpg",
+    "title": "Missing Fields Scan (JPG)",
+    "description": "Scanned JPG missing invoice number and tax breakdown to test missing-field warnings.",
+    "format": "JPG",
+    "distributor": "Vijayanagar Home Care Agencies",
+    "invoice_number": "",
+    "expected_total": 5592.0,
+    "synthetic_notice": "SYNTHETIC DEMO DOCUMENT"
+  },
+  {
+    "filename": "sample_invoice_5_dairy_restock.pdf",
+    "title": "Dairy & Beverage Restock (PDF)",
+    "description": "Vector PDF distributor invoice for fast-moving dairy and beverage items.",
+    "format": "PDF",
+    "distributor": "South India Dairy Supply",
+    "invoice_number": "DEMO-INV-2026-905",
+    "expected_total": 7974.75,
+    "synthetic_notice": "SYNTHETIC DEMO DOCUMENT"
+  },
+  {
+    "filename": "sample_invoice_6_grains_bulk.pdf",
+    "title": "Bulk Beverages & Snacks (PDF)",
+    "description": "Vector PDF distributor invoice for tea, coffee, and instant noodles.",
+    "format": "PDF",
+    "distributor": "Sahyadri Foods Wholesale",
+    "invoice_number": "DEMO-INV-2026-906",
+    "expected_total": 9282.0,
+    "synthetic_notice": "SYNTHETIC DEMO DOCUMENT"
+  }
+]

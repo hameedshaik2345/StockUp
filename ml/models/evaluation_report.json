@@ -1,0 +1,106 @@
+{
+  "trained_at": "2026-12-18T12:19:39.435637+00:00",
+  "seed": 42,
+  "split": {
+    "train_rows": 69825,
+    "val_rows": 15105,
+    "test_rows": 15105,
+    "train_start": "2026-01-01",
+    "train_end": "2026-09-02",
+    "val_start": "2026-09-03",
+    "val_end": "2026-10-25",
+    "test_start": "2026-10-26",
+    "test_end": "2026-12-17"
+  },
+  "selected_model": "xgboost",
+  "selected_model_label": "XGBoost Regressor",
+  "selection_criterion": "Lowest validation WAPE (tie-breaker: validation RMSE)",
+  "metrics": {
+    "moving_average": {
+      "label": "Moving Average Baseline (14d)",
+      "validation": {
+        "mae": 2.1401,
+        "rmse": 2.8318,
+        "wape": 34.93
+      },
+      "test": {
+        "mae": 2.2215,
+        "rmse": 2.9905,
+        "wape": 36.2
+      }
+    },
+    "random_forest": {
+      "label": "Random Forest Regressor",
+      "validation": {
+        "mae": 2.0145,
+        "rmse": 2.6665,
+        "wape": 32.88
+      },
+      "test": {
+        "mae": 2.0169,
+        "rmse": 2.7197,
+        "wape": 32.86
+      }
+    },
+    "xgboost": {
+      "label": "XGBoost Regressor",
+      "validation": {
+        "mae": 2.0106,
+        "rmse": 2.6706,
+        "wape": 32.81
+      },
+      "test": {
+        "mae": 2.013,
+        "rmse": 2.711,
+        "wape": 32.8
+      }
+    }
+  },
+  "residual_std": {
+    "moving_average": 2.9856,
+    "random_forest": 2.7093,
+    "xgboost": 2.7013
+  },
+  "feature_columns": [
+    "day_of_week",
+    "month",
+    "day_of_month",
+    "is_weekend",
+    "is_month_start",
+    "is_festival",
+    "seasonal_sin",
+    "seasonal_cos",
+    "category_code",
+    "unit_price",
+    "price_change_pct",
+    "lag_1",
+    "lag_7",
+    "lag_14",
+    "rolling_mean_7",
+    "rolling_mean_14",
+    "rolling_mean_30",
+    "rolling_std_7",
+    "product_hist_mean"
+  ],
+  "feature_importances": {
+    "product_hist_mean": 0.3673,
+    "rolling_mean_30": 0.2674,
+    "rolling_mean_14": 0.1384,
+    "is_weekend": 0.0786,
+    "day_of_week": 0.0295,
+    "is_festival": 0.0213,
+    "rolling_mean_7": 0.0157,
+    "month": 0.01,
+    "seasonal_sin": 0.0097,
+    "seasonal_cos": 0.0089,
+    "category_code": 0.0084,
+    "is_month_start": 0.0077,
+    "unit_price": 0.0072,
+    "day_of_month": 0.0067,
+    "lag_14": 0.006,
+    "rolling_std_7": 0.006,
+    "lag_1": 0.0057,
+    "lag_7": 0.0054,
+    "price_change_pct": 0.0
+  }
+}

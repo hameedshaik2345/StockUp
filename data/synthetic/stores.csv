@@ -1,0 +1,6 @@
+store_id,merchant_name,store_name,location,phone,gstin,is_demo_default
+STR-001,Ramesh Gowda,Sri Lakshmi Kirana & General Store,"Indiranagar, Bengaluru, Karnataka",+91 98000 10201,29AABCS1429B1Z5,True
+STR-002,Savita Kulkarni,Annapurna Super Mart,"Gokulam, Mysuru, Karnataka",+91 98000 10202,29AADCA9281K1Z2,False
+STR-003,Basavaraj Patil,Namma Provision Stores,"Vidyanagar, Hubballi, Karnataka",+91 98000 10203,29AAECN5512H1Z8,False
+STR-004,Harish Shetty,Kaveri Daily Needs,"Kadri, Mangaluru, Karnataka",+91 98000 10204,29AAFCK7719M1Z1,False
+STR-005,Manjunath Rao,Shree Ganesh Kirana,"S.S. Puram, Tumakuru, Karnataka",+91 98000 10205,29AAGCS3304R1Z9,False
