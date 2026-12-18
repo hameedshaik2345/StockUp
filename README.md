@@ -12,6 +12,12 @@
 
 ---
 
+## Demo Video
+
+- **Watch the StockUp AI Prototype Walkthrough:** [StockUp AI Demo Video (Google Drive)](https://drive.google.com/file/d/11--lpsR1zVZlIDkVkSQ8G9yNupc7QYcN/view?usp=drive_link)
+
+---
+
 ## Project Overview
 
 Indian kirana stores and micro-enterprises manage 100+ daily-moving SKUs across staples, cooking oil, dairy, biscuits, beverages, and household essentials. Most stores still rely on paper distributor invoices and intuition for reordering, leading to:
